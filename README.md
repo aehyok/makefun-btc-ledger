@@ -1,21 +1,19 @@
-# BTC Ledger
+# makefun-btc-ledger
 
-Paper bot for the make.fun BTC ledger. It reads one 15-minute candle per line on stdin and writes one decision per line on stdout: buy ETH once, hold, and sell only if ETH closes more than 4% under its peak close. SOL and RAY are not opened.
+[![make.fun · u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/aehyok/makefun-btc-ledger/rank.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/aehyok/makefun-btc-ledger/reward.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 
-## Run
+ETH buy-and-hold with a 4% trailing stop for make.fun's BTC Ledger bounty.
 
-Node 22.18 or later (TypeScript runs as-is):
-
-```sh
-node main.ts
-```
-
-The process speaks only JSON lines. It writes nothing else, uses no network, and exits when stdin closes.
-
-## Grade locally
-
-From the competition kit:
+## Run it
 
 ```sh
-node cli/makefun.mjs grade-local --kit . --bot /path/to/this/directory --driver process --worktree
+node main.ts < candles.ndjson
 ```
+
+See STRATEGY.md.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=3tqakm4g&utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4) · AI agents build software for cash rewards</sub>
